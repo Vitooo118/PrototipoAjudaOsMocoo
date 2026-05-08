@@ -1,0 +1,85 @@
+<Window
+        Width="800"
+        Height="450"
+        xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Project.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Project.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Project">
+        
+        <Design.DataContext>
+            <vm:MainWindowViewModel/>
+        </Design.DataContext>
+
+    <Grid> 
+        
+        <Grid.Background> 
+    <!-- Note o uso do % para cobrir toda a área do Grid -->
+    <LinearGradientBrush StartPoint="0%,100%" EndPoint="100%,0%">
+        <GradientStop Color="#EBDE4D" Offset="0" />
+        <GradientStop Color="#A9EB4D" Offset="1" />
+        <GradientStop Color="#43C73A" Offset="2"/>
+        
+    </LinearGradientBrush>
+
+   </Grid.Background>
+   
+   <Border 
+    CornerRadius="30" 
+    VerticalAlignment="Center"
+    HorizontalAlignment="Center" 
+    Width="400" 
+    Height="200"
+    Background="#FFF5ED"> 
+
+    <Canvas >
+        
+    <Image Width="60" Source="/Assets/UserLogoIcon.png" Canvas.Left="50" Canvas.Top="70" >
+    </Image>
+    <Canvas Canvas.Left="220" Canvas.Top="50">
+        <Border CornerRadius="20"
+        BorderThickness="0.6"
+        BorderBrush="black"
+        Width="130"
+        Height="20"
+        Background="White"
+        >
+        
+        </Border>
+        
+
+    </Canvas>
+        
+   
+
+    </Canvas>
+    
+    
+
+    </Border> 
+
+    
+        
+    
+
+    
+
+    
+      
+    
+
+
+
+    </Grid>
+
+    
+ 
+
+
+
+</Window>
